@@ -1,0 +1,1927 @@
+{
+ "about": [
+  "<b>\"Literature and Art are the Finite Expressions of the Infinite Mind\"</b>",
+  "Expresso was formed back in 2019 with a vision to celebrate the infinite mind. Expresso came up as an amalgamation of both Literary and Arts Clubs of NIT Patna and brought them together, 'Infinite Ideas, One Place'.",
+  "We believe in bringing out one's true creative self and building the courage to stand among all. Guided and supported by our Dean Student Welfare, Dr. Prakash Chandra and also our Professor In charge, Dr. Khursheed Ahmad, and not to mention the sincere efforts of the founding members and the team we have grown up and are still rising."
+ ],
+ "quotes": [
+  {
+   "text": "Exercise the writing muscle every day, even if it is only a letter, notes, a title list, a character sketch, a journal entry. Writers are like dancers, like athletes. Without that exercise, the muscles seize up.",
+   "by": "- Jane Yolen",
+   "img": "quotes/doodle6"
+  },
+  {
+   "text": "People on the outside think there's something magical about writing, that you go up in the attic at midnight and cast the bones and come down in the morning with a story, but it isn't like that. You sit in back of the typewriter and you work, and that's all there is to it.",
+   "by": "- Harlan Ellison",
+   "img": "quotes/doodle7"
+  },
+  {
+   "text": "The more closely the author thinks of why he wrote, the more he comes to regard his imagination as a kind of self-generating cement which glued his facts together, and his emotions as a kind of dark and obscure designer of those facts. Reluctantly, he comes to the conclusion that to account for his book is to account for his life.",
+   "by": "- Richard Wright",
+   "img": "quotes/doodle5"
+  }
+ ],
+ "events": [
+  {
+   "title": "UPCOMING/ONGOING ..EVENTS..",
+   "items": [
+    {
+     "title": "HOMECOMING'22",
+     "html": "Missing Saptak and Expresso's live performances ??🤪 <br> Hola people !!!! <br> <b>Saptak</b>🎸 <b>and Expresso</b> ✨ <b>are coming together to turn up the stage and all set to fire</b>💫. <br> ♨️♨️♨️♨️ <br> Excited ?? <br> for the musical evening full of non-stop Melodies and shayaris?? <br> We are organising Jamming and Open mic to bloom your minds with music and unhide the talents of our college 💯. <br> 📅 Date: 9th April, 2022 <br> ⌚ Time: 6:00 PM <br> It's a golden opportunity for those who want to dedicate their emotions to their loved ones through words, Come up and fill the below form <br> <br> <b> <a href=\"https://forms.gle/Ppmei2eXBfPKXQfx5\">SUBMIT FORM</a> </b>",
+     "links": [],
+     "images": [
+      "events/homecoming-22"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "..FUN😍EVENTS..",
+   "items": [
+    {
+     "title": "Expresso Martinee 2.0",
+     "html": "Having fun is the best way to learn. <b>Expresso NITP</b> wanted to refresh your minds with movie hour🎟️!! <br> Finally it had been offline, So we started the 1st offline event with something exciting✨. <br> <b>Expresso Martinee 2.0</b> was a movie show🍿 where all the entrants could enjoy the movie <b>Ranjhana</b> - <b>A True Love Story</b>💌 with their buddies 👥. <br> For further updates visit our <a href=\"https://www.instagram.com/expresso_nitp/\"><b>Instagram Page</b> </a>.",
+     "links": [],
+     "images": [
+      "events/expresso-martinee-2"
+     ]
+    },
+    {
+     "title": "Secret Valentine",
+     "html": "Well you droped your Secret confessions to the person you <b>care</b> about while being <b>anonymous</b>. <br> We posted all those messages on <b>14th Feb</b>😍 on instagram stories. The receivers also replied to those messages they received, and we posted those replies also. All the confessions and those replies have been saved in the instagram highlight section.",
+     "links": [
+      {
+       "label": "instagram highlights",
+       "href": "https://www.instagram.com/expresso_nitp/"
+      }
+     ],
+     "images": [
+      "events/valentine-2022"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "..PAST EVENTS..",
+   "items": [
+    {
+     "title": "Sahitya Varta",
+     "html": "<b>Hey everyone! 👋</b>Hope you all were doing well🥳. <br>\"Literature is the art of discovering something extraordinary about ordinary people🪄 <br> <b><b>Expresso NITP</b> in Association with Thoughts 'n' Ink </b> <br> <br> For further upadates and result stay tuned to our <a href=\"https://www.instagram.com/expresso_nitp/\">Instagram Page. </a>",
+     "links": [
+      {
+       "label": "Rulebook",
+       "href": "/docs/sahitya-varta-rulebook.pdf"
+      }
+     ],
+     "images": [
+      "events/sahitya-varta"
+     ]
+    },
+    {
+     "title": "AMORE",
+     "html": "<b>A Calligraphy compatition</b><br> <b>Hello TACs</b>, We the Expresso (The Art and Literary club of NIT Patna) are organizing a calligraphy Compatiton. <br> In this event you have to write name/relation of your favourite person in CALLIGRAPHY and describe them in about 3 lines on a white paper.<br> We are expecting a huge response from your side. <br><br>deadline for submit your entry is <b>14 NOV 21</b>, 5:00pm IST. <br> For further upadates and result stay tuned to our <a href=\"https://www.instagram.com/expresso_nitp/\">Instagram Page</a>.",
+     "links": [],
+     "images": [
+      "events/amore"
+     ]
+    },
+    {
+     "title": "WAR OF WORDS",
+     "html": "<b>A Group Debate Compatiton</b><br> <b>Hello NIT Patna</b>, We the Expresso NITP are organizing a group Debate Compatiton. We are expecting a huge response from your side. For knowing more about Debate/Group Debate visite <a href=\"https://www.living-democracy.com/textbooks/volume-4/students-manual-6/student-handout-35/\">Hint</a><br><br> <b>14 NOV 21</b>,5:00pm-8:00pm IST. on <b>Microsoft Teams</b>, link will be provided.",
+     "links": [],
+     "images": [
+      "events/warofwords"
+     ]
+    },
+    {
+     "title": "LIVE WEBINAR (TALKSHOW)",
+     "html": "<b>Tempestuous Talkshow</b><br> A bewildering talk show wrapped with beguiling, extensively prominent yet flabber gasting themes like the esoteric realm of literature, the pristine yore of India, the wizardry of science fiction, the business world, the empowerment of women, and a lot more intriguing and innovative notions that could help us in our journey to chase the odds, is coming up, <b>featuring the author of the best-selling book \"The last queen of Kashmir\" , Mr. Rakesh Kaul. </b><br><br> Expresso NIT Patna has got an esteemed opportunity to hold a mind-boggling talk show with <b>Mr. Rakesh Kaul</b>, an IIT Delhi graduate, a business tycoon and the Chairman of the Indo-American Arts Council.",
+     "links": [],
+     "images": [
+      "events/guest-lecture",
+      "events/gl3",
+      "events/gl5",
+      "events/gl1"
+     ]
+    },
+    {
+     "title": "DIGITAL ART WORKSHOP",
+     "html": "It was basically an introductory workshop for digital art. Everyone was taught about different softwares that are being used nowdays for digital arts and also about different brushes for digital art. Everyone also got a hands on experience of making a Cactus in AutoDesk Sketch Book. This Workshop was taken by our Senior Insha Nadeem Mam, who is well experienced in the field of digital art and designing. It was open for everyone who wanted to learn digital arts and do not know where to start from.",
+     "links": [],
+     "images": [
+      "events/poster",
+      "events/da-workshop",
+      "events/da1",
+      "events/da3"
+     ]
+    },
+    {
+     "title": "TURN COAT",
+     "html": "\"You can speak well if your tounge can deliever the message of your heart\". With this thought in mind, The Expresso conducted its very first event \"TURNCOAT\" for the year 2021. In this event, participants chose a formal and an informal topic from the bucket of given topics (virtual chits) and then had to speak on the former one until and unless asked to change to the latter. The objective of this event was to embibe confidence and interaction within students. This new refreshing event which was one of its type was widely welcomed and was a great booster for the newbies as well. They got a platform where they could test their skills such as instictive thinking, verbal presentation as well as language efficiency.",
+     "links": [],
+     "images": [
+      "events/turncoat",
+      "events/turncoat1",
+      "events/turncoat2",
+      "events/turncoat3"
+     ]
+    },
+    {
+     "title": "INKTOBER 2020",
+     "html": "An online event organised every year in october to collect and showcase the arts of Expresso art club members on our social media handles. A prompt list is circulated in advance having different theme everyday and the artist have to make the arts according to the given theme. And for each theme, few of the best are displayed on aur social medias.",
+     "links": [],
+     "images": [
+      "events/chinmayee-6",
+      "events/tanzeel10",
+      "events/nitin5",
+      "events/nitin3"
+     ]
+    },
+    {
+     "title": "WATER COLOR PAINTING WORKSHOP",
+     "html": "A watercolor painting workshop was organised for the Expresso Arts club members to teach them some new tips and tricks which they can apply in the future. The workshop was taken by seniors having prior experience in this field. This was an event organised so that everyone can apply whatever they have learnt and where everyone can learn with each other and grow their skills.",
+     "links": [],
+     "images": [
+      "events/9-1",
+      "events/2",
+      "events/3",
+      "events/6"
+     ]
+    },
+    {
+     "title": "MOCK MUN SESSION",
+     "html": "A session organised to explain and introduce about Model United Nation (MUN) to everyone who is new to this. Also a Mock MUN session was conducted to give real experience to the audiences.",
+     "links": [],
+     "images": [
+      "events/10",
+      "events/12",
+      "events/13",
+      "events/14"
+     ]
+    },
+    {
+     "title": "SKETCHING WORKSHOP",
+     "html": "A workshop organised to teach the basics of sketching and built up from there. One of the senior who is experienced in sketching took the workshop. This workshop was open for everyone who is interested in sketching or wants to learn the basics. No prequisites were required for this workshop and everyone was taught to make the sketch of an eye using pencil strokes.",
+     "links": [],
+     "images": [
+      "events/a2",
+      "events/a3",
+      "events/a4",
+      "events/a1"
+     ]
+    },
+    {
+     "title": "MOCK PARLIAMENTARY DEBATE",
+     "html": "A mock MUN session was arranged to introduce the basics of Parliamentary debate for everyone who is new to parliamentary debates. The basics of Parliamentary debates were introduced and then Two Mock Parliamentary debate sessions were held to give the overall view of the debate. It was properly judged by seniors having prior experience in this field with proper criticism and explaining each and every point to the audience.",
+     "links": [],
+     "images": [
+      "events/19",
+      "events/17",
+      "events/15",
+      "events/16"
+     ]
+    },
+    {
+     "title": "INKTOBER 2019",
+     "html": "An online event organised every year in october to collect and showcase the arts of Expresso art club members on our social media handles. A prompt list is circulated in advance having different theme everyday and the artist have to make the arts according to the given theme. And for each theme, few of the best are displayed on aur social medias.",
+     "links": [],
+     "images": [
+      "events/f2",
+      "events/f4",
+      "events/f3",
+      "events/f1"
+     ]
+    },
+    {
+     "title": "OPEN MIC",
+     "html": "After the establishment of the club, Open Mic was the first major event organised by Expresso NITP. Organised and hosted in the cafeteria of SAC building. It was open for any kind of performances. It again witnessed huge particaption and amazing performances from seniors to juniors and from story telling to shayaris. It was an event where everyone spoke their heart out. Some Final years students also shared the story of their amazing four year journey in NITP.",
+     "links": [],
+     "images": [
+      "events/a15",
+      "events/a16",
+      "events/a17",
+      "events/screenshot6"
+     ]
+    },
+    {
+     "title": "AUDITION FOR EXPRESSO NITP",
+     "html": "Expresso NITP organised its first ever auditions for selected their new members for the year 19 - 20. We saw a huge number of partcipation in this event in the very first year itself, more than 100 people came for the auditions in different genres, be it art, poetry, debates, speaking skills, writing skills, group discussions and shayari.",
+     "links": [],
+     "images": [
+      "events/32",
+      "events/a13",
+      "events/a14",
+      "events/a12"
+     ]
+    }
+   ]
+  }
+ ],
+ "sahitya": {
+  "title": "SAHITYA VARTA",
+  "img": "events/sahitya-vartax",
+  "items": [
+   {
+    "title": "Vaktavya",
+    "html": "इस प्रतियोगिता के २ स्तर होंगे<br> 🔸पहला स्तर (Preliminary round)<br> दिनांक -17th Feb 2022 <br> समय – 4 PM<br> 🔸दूसरा स्तर (Final Round)<br> दिनांक -18th Feb 2022<br> समय- 7-8:30PM<br> विषय- भारत में आरक्षण प्रणाली (Reservation system) का वर्तमान स्वरूप सही हैं?<br> निर्णायक - संजय द्विवेदी, वीणा कुमारी<br> 🔸🥇 विजेताओं को पुरस्कृत किया जाएगा (prizes worth Rs.3000)<br> <br> For further upadates and result stay tuned to our <a href=\"https://www.instagram.com/expresso_nitp/\">Instagram Page</a>.",
+    "links": [
+     {
+      "label": "APPLY NOW",
+      "href": "https://script.google.com/macros/s/AKfycbxCz3n2n_KjUp2c-80zGtFu5rYLqzLbLbUBotZ4Qaz9NQpMebUzez9EsRgrvJ6QyPycbg/exec"
+     }
+    ],
+    "images": [
+     "events/hindi-debate"
+    ]
+   },
+   {
+    "title": "Verses Vs Verses",
+    "html": "\"Poetries are not just poetries, they are mirrors to your soul…\"<br> Poetry competition<br> There will be 2 levels<br> 🔸Round 1 - Elimination round<br> *Participants will submit their poems and the selected ones will qualify to the Recitation round.<br> 🔸Round 2 - Recitation Evening<br> Date- 19th Feb 2022<br> Time- 6-7:30 PM<br> Topic- <br> Judges- Agnimesh Mahapatra, Richa Yadav<br> 🔸🥇Winners will be awarded with prizes (worth Rs.3000) <br> For further upadates and result stay tuned to our <a href=\"https://www.instagram.com/expresso_nitp/\">Instagram Page</a>.",
+    "links": [
+     {
+      "label": "APPLY NOW",
+      "href": "https://script.google.com/macros/s/AKfycbyCtyJt5dPo_6eaq8-42thLRHgLMSwu4NoqZF6NNw8WaVBNnbydHA8oU7t944A5pEh9rg/exec"
+     }
+    ],
+    "images": [
+     "events/english-poetry"
+    ]
+   },
+   {
+    "title": "kakahara",
+    "html": "हम मनुष्य जीवन भर केवल एक छात्र हैं।<br> (और किसीने खूब कहा है कि ज्ञान जहां से मिले, ले लेना चाहिए)<br> ✴️ककहरा✴️ <br> Guest Speaker- Dr.Neelima Singh<br> दिनांक- 20th Feb 2022<br> समय- 3-5 PM<br> For further upadates and result stay tuned to our <a href=\"https://www.instagram.com/expresso_nitp/\">Instagram Page</a>.",
+    "links": [],
+    "images": [
+     "events/kakahara"
+    ]
+   },
+   {
+    "title": "Talk Show",
+    "html": "Guest speaker- Geetanjali Shree<br> Date- 21st Feb 2022<br> Time- 7-8:30 PM<br> हिंदी साहित्य हमारी पहचान व हमारा गर्व हैं।<br> इस विषय पर अपने आपको सचेत करने का यह अवसर गंवाना सही नहीं…! <br> For further upadates and result stay tuned to our <a href=\"https://www.instagram.com/expresso_nitp/\">Instagram Page</a>.",
+    "links": [],
+    "images": [
+     "events/talk-show"
+    ]
+   }
+  ]
+ },
+ "team": [
+  {
+   "title": "SPECIAL MENTIONS",
+   "people": [
+    {
+     "role": "DEAN STUDENTS WELFARE",
+     "name": "DR. PRAKASH CHANDRA",
+     "detail": "",
+     "photo": "team/prakash-sir",
+     "links": []
+    },
+    {
+     "role": "PROFESSOR IN CHARGE",
+     "name": "DR. KHURSHEED AHMED",
+     "detail": "",
+     "photo": "team/khursheed-sir",
+     "links": []
+    }
+   ]
+  },
+  {
+   "title": "FOUNDING MEMBERS",
+   "people": [
+    {
+     "role": "",
+     "name": "PRIYANSH KHARE",
+     "detail": "",
+     "photo": "team/priyansh-khare",
+     "links": []
+    },
+    {
+     "role": "",
+     "name": "ADITYA SINGH",
+     "detail": "",
+     "photo": "team/aditya-singh",
+     "links": []
+    },
+    {
+     "role": "",
+     "name": "KETKI CHURI",
+     "detail": "",
+     "photo": "team/ketki-churi",
+     "links": []
+    },
+    {
+     "role": "",
+     "name": "HARSH",
+     "detail": "",
+     "photo": "team/harsh",
+     "links": []
+    },
+    {
+     "role": "",
+     "name": "SMRITI PAL",
+     "detail": "",
+     "photo": "team/smriti-pal",
+     "links": []
+    },
+    {
+     "role": "",
+     "name": "ADITI",
+     "detail": "",
+     "photo": "team/aditi-anshu",
+     "links": []
+    },
+    {
+     "role": "",
+     "name": "ABDUL AZIZ",
+     "detail": "( Graduate 2K16 )",
+     "photo": "team/aziz",
+     "links": []
+    }
+   ]
+  },
+  {
+   "title": "BEARERS 2021-22",
+   "people": [
+    {
+     "role": "PRESIDENT",
+     "name": "Ketki Churi",
+     "detail": "ME (1801107)",
+     "photo": "team/ketki-churi",
+     "links": [
+      [
+       "mail",
+       "mailto:ketkic.ug18.me@nitp.ac.in"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/ketki_umesh_/"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/ketki-churi-30b76b181"
+      ]
+     ]
+    },
+    {
+     "role": "VICE PRESIDENT",
+     "name": "Akash Deep Narayan",
+     "detail": "CSE (1906005)",
+     "photo": "team/aakash-deep",
+     "links": [
+      [
+       "mail",
+       "mailto:akashn.ug19.cs@nitp.ac.in"
+      ],
+      [
+       "github",
+       "https://github.com/k-akash-i"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/akashdeepnarayan"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/akash-deep-narayan-42a341156"
+      ]
+     ]
+    },
+    {
+     "role": "SECRETARY",
+     "name": "Shreyashi Kumari",
+     "detail": "ECE (1904141)",
+     "photo": "team/shreyashi",
+     "links": [
+      [
+       "mail",
+       "mailto:shreyashikumari2019@gmail.com"
+      ],
+      [
+       "facebook",
+       "https://www.facebook.com/shreyashi.kumari.792"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/shreyashisahay/"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/shreyashi-kumari-7bab121a1"
+      ]
+     ]
+    },
+    {
+     "role": "TREASURER",
+     "name": "Simran Kumari",
+     "detail": "ECE (1904101)",
+     "photo": "team/simran",
+     "links": [
+      [
+       "mail",
+       "mailto:simranrock89@gmail.com"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/__.roy.15__/"
+      ]
+     ]
+    },
+    {
+     "role": "LITERARY HEAD",
+     "name": "Anamika Kumari",
+     "detail": "EE (1902005)",
+     "photo": "team/anamika-kumari",
+     "links": [
+      [
+       "mail",
+       "mailto:anamikak.ug19.ee@nitp.ac.in"
+      ],
+      [
+       "facebook",
+       "https://www.facebook.com/profile.php?id=100013657329110"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/anamikaaa__k"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/anamika-kumari-8b9a6b1b2"
+      ]
+     ]
+    },
+    {
+     "role": "ARTS HEAD",
+     "name": "Tanzeelur Rahman",
+     "detail": "ARCH (1905023)",
+     "photo": "team/tanzeel",
+     "links": [
+      [
+       "mail",
+       "mailto:tanzeelurr.ug19.ar@nitp.ac.in"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/thatxeel"
+      ]
+     ]
+    },
+    {
+     "role": "P R HEAD",
+     "name": "Kumar Srijan",
+     "detail": "ECE (1904021)",
+     "photo": "team/kumar-srijan",
+     "links": [
+      [
+       "mail",
+       "mailto:kumars.ug19.ec@nitp.ac.in"
+      ]
+     ]
+    },
+    {
+     "role": "EVENT COORDINATOR",
+     "name": "Zohaib Bin Hamid",
+     "detail": "EE (1902055)",
+     "photo": "team/zohaib-bin-hamid",
+     "links": [
+      [
+       "mail",
+       "mailto:hamidzohaibbin@gmail.com"
+      ],
+      [
+       "facebook",
+       "https://www.facebook.com/profile.php?id=100011489690896"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/zohaib._.bin._.hamid"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/zohaib-bin-hamid-597003194"
+      ]
+     ]
+    },
+    {
+     "role": "MEDIA HEAD",
+     "name": "Neelotpal S Raghuvanshi",
+     "detail": "CIVIL(1903039)",
+     "photo": "team/neelotpal-singh-neelotpal-singh",
+     "links": [
+      [
+       "mail",
+       "mailto:neelotpalr.ug19.ce@nitp.ac.in"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/singhneelotpal/"
+      ]
+     ]
+    },
+    {
+     "role": "WEB HEAD",
+     "name": "Aastha Sinha",
+     "detail": "ECE (1904155)",
+     "photo": "team/aastha-sinha",
+     "links": [
+      [
+       "mail",
+       "mailto:asthasinha2305@gmail.com"
+      ],
+      [
+       "github",
+       "https://github.com/AasthaSinha2305"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/aastha-sinha-03751419b/"
+      ]
+     ]
+    },
+    {
+     "role": "WEB HEAD",
+     "name": "Abhishek Kumar",
+     "detail": "CE (1903108)",
+     "photo": "team/abhishek-kumar",
+     "links": [
+      [
+       "mail",
+       "mailto:abhishekmgs9@gmail.com"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "bearers 2020-21",
+   "people": [
+    {
+     "role": "PRESIDENT",
+     "name": "Aman Chaturvedi",
+     "detail": "EE (1702027)",
+     "photo": "team/lomindil",
+     "links": [
+      [
+       "mail",
+       "mailto:amnchaturvedi1@gmail.com"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/hum__sukhan"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/aman-chaturvedi-252630170"
+      ]
+     ]
+    },
+    {
+     "role": "VICE PRESIDENT",
+     "name": "Ketki Churi",
+     "detail": "ME (1801107)",
+     "photo": "team/ketki-churi",
+     "links": [
+      [
+       "mail",
+       "mailto:ketkic.ug18.me@nitp.ac.in"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/ketki_umesh_/"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/ketki-churi-30b76b181"
+      ]
+     ]
+    },
+    {
+     "role": "TREASURER",
+     "name": "Aditya Singh",
+     "detail": "ME (1801097)",
+     "photo": "team/aditya-singh",
+     "links": [
+      [
+       "mail",
+       "mailto:adityas.ug18.me@nitp.ac.in"
+      ],
+      [
+       "facebook",
+       "https://www.facebook.com/doingitlater/"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/doingitlater/"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/aditya47"
+      ]
+     ]
+    },
+    {
+     "role": "SECRETARY",
+     "name": "Aditi",
+     "detail": "ECE (1804144)",
+     "photo": "team/aditi-anshu",
+     "links": [
+      [
+       "mail",
+       "mailto:aditianshu09@gmail.com"
+      ],
+      [
+       "facebook",
+       "https://www.facebook.com/aditi.anshu.9/"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/anshu_aditi"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/aditi-anshu-2202a3194"
+      ]
+     ]
+    },
+    {
+     "role": "LITERARY HEAD",
+     "name": "Priyansh Khare",
+     "detail": "EE (1802017)",
+     "photo": "team/priyansh-khare",
+     "links": [
+      [
+       "mail",
+       "mailto:priyansh@ieee.org"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/priyanshk.exe"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/priyansh-khare-093180179"
+      ]
+     ]
+    },
+    {
+     "role": "ARTS HEAD",
+     "name": "Meenal Badge",
+     "detail": "CE (1803101)",
+     "photo": "team/meenal",
+     "links": [
+      [
+       "mail",
+       "mailto:meenalb.ug18.ce@nitp.ac.in"
+      ]
+     ]
+    },
+    {
+     "role": "P R HEAD",
+     "name": "Dewansh Srivastav",
+     "detail": "CE (1803017)",
+     "photo": "team/dewansh-srivastav",
+     "links": [
+      [
+       "mail",
+       "mailto:dewanshs.ug18.ce@nitp.ac.in"
+      ],
+      [
+       "facebook",
+       "https://m.facebook.com/dewansh.srivastav"
+      ],
+      [
+       "instagram",
+       "https://www.instagram.com/dewanshsrivastav"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/dewansh-srivastav-27782b166"
+      ]
+     ]
+    },
+    {
+     "role": "EVENT COORDINATOR",
+     "name": "Subhrat Chaturvedi",
+     "detail": "ARCHI (1805030)",
+     "photo": "team/subhrat-chaturvedi",
+     "links": [
+      [
+       "mail",
+       "mailto:subhratc.ug18.ar@nitp.ac.in"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/khudirang/"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/subhrat-chaturvedi-b91402175"
+      ]
+     ]
+    },
+    {
+     "role": "EVENT CO-COORDINATOR",
+     "name": "Srikar",
+     "detail": "ARCHI (1805032)",
+     "photo": "team/srikarsai-bollam",
+     "links": [
+      [
+       "mail",
+       "mailto:bollams.ug18.ar@nitp.ac.in"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/srikar_sai_bollam/"
+      ]
+     ]
+    },
+    {
+     "role": "MEDIA COORDINATOR",
+     "name": "Garima Singh",
+     "detail": "CSE (1806143)",
+     "photo": "team/garima-singh",
+     "links": [
+      [
+       "mail",
+       "mailto:garingh128@gmail.com"
+      ],
+      [
+       "facebook",
+       "https://www.facebook.com/garima1208"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/garyysin"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/garimasinghnitp/"
+      ]
+     ]
+    },
+    {
+     "role": "MEDIA CO-COORDINATOR",
+     "name": "Varadraj",
+     "detail": "ARCHI (1805028)",
+     "photo": "team/varad-raj",
+     "links": [
+      [
+       "mail",
+       "mailto:varadraj330@gmail.com"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/varadraj-b3659217b"
+      ]
+     ]
+    },
+    {
+     "role": "CO-LITERARY HEAD",
+     "name": "Shreyashi Kumari",
+     "detail": "ECE (1904141)",
+     "photo": "team/shreyashi",
+     "links": [
+      [
+       "mail",
+       "mailto:shreyashikumari2019@gmail.com"
+      ],
+      [
+       "facebook",
+       "https://www.facebook.com/shreyashi.kumari.792"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/shreyashisahay/"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/shreyashi-kumari-7bab121a1"
+      ]
+     ]
+    },
+    {
+     "role": "CO-ART HEAD",
+     "name": "Akash Kumar",
+     "detail": "ME (1901061)",
+     "photo": "team/akash-kumar",
+     "links": [
+      [
+       "mail",
+       "mailto:akashk.ug19.me@nitp.ac.in"
+      ],
+      [
+       "facebook",
+       "https://www.facebook.com/profile.php?id=100009288582186"
+      ],
+      [
+       "instagram",
+       "https://www.instagram.com/akash_2771_thakur/"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/akash-kumar-54b817202"
+      ]
+     ]
+    },
+    {
+     "role": "EVENT CO-COORDINATOR",
+     "name": "Zohaib Bin Hamid",
+     "detail": "EE (1902055)",
+     "photo": "team/zohaib-bin-hamid",
+     "links": [
+      [
+       "mail",
+       "mailto:hamidzohaibbin@gmail.com"
+      ],
+      [
+       "facebook",
+       "https://www.facebook.com/profile.php?id=100011489690896"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/zohaib._.bin._.hamid"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/zohaib-bin-hamid-597003194"
+      ]
+     ]
+    },
+    {
+     "role": "EVENT CO-COORDINATOR",
+     "name": "Archana Garge",
+     "detail": "CSE (1906124)",
+     "photo": "team/archana-garge",
+     "links": [
+      [
+       "mail",
+       "mailto:gargea.ug19.cs@nitp.ac.in"
+      ],
+      [
+       "facebook",
+       "https://www.facebook.com/archana.garge.71"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/_archana_g_"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/archanagarge2791"
+      ]
+     ]
+    },
+    {
+     "role": "DESIGN HEAD",
+     "name": "Priyanka Kumari",
+     "detail": "ME (1901055)",
+     "photo": "team/priyanka-kumari",
+     "links": [
+      [
+       "mail",
+       "mailto:priyanka404gm@gmail.com"
+      ],
+      [
+       "facebook",
+       "https://www.facebook.com/profile.php?id=100012735997746"
+      ],
+      [
+       "instagram",
+       "https://www.instagram.com/priyanka_404/"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/priyanka-kumari-4108721a6"
+      ]
+     ]
+    },
+    {
+     "role": "DESIGN HEAD",
+     "name": "Lavanya Singla",
+     "detail": "CSE (1906168)",
+     "photo": "team/lavanya-singla",
+     "links": [
+      [
+       "mail",
+       "mailto:lavanyas.ug19.cs@nitp.ac.in"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/lavanya-singla-0576b71b8/"
+      ]
+     ]
+    },
+    {
+     "role": "MEDIA HEAD",
+     "name": "Sameer Nautiyal",
+     "detail": "IMSC PHY (1910007)",
+     "photo": "team/sameer-nautiyal",
+     "links": [
+      [
+       "mail",
+       "mailto:sameernautiyal02@gmail.com"
+      ],
+      [
+       "facebook",
+       "https://www.facebook.com/sameer.nautiyal.967"
+      ],
+      [
+       "instagram",
+       "https://www.instagram.com/mitshd?r=nametag"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/sameer-nautiyal-0969961b3"
+      ]
+     ]
+    },
+    {
+     "role": "MEDIA CO-COORDINATOR",
+     "name": "Nitesh Kumar",
+     "detail": "ECE (1904030)",
+     "photo": "team/nitesh-kumar",
+     "links": [
+      [
+       "mail",
+       "mailto:niteshsingh16851685@gmail.com"
+      ],
+      [
+       "facebook",
+       "https://www.facebook.com/niteshsingh.niteshsingh.58"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/nitesh_ka_insta"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/nitesh-kumar-35b6b61b5"
+      ]
+     ]
+    },
+    {
+     "role": "EDITOR-IN-CHIEF",
+     "name": "Anamika Kumari",
+     "detail": "EE (1902005)",
+     "photo": "team/anamika-kumari",
+     "links": [
+      [
+       "mail",
+       "mailto:anamikak.ug19.ee@nitp.ac.in"
+      ],
+      [
+       "facebook",
+       "https://www.facebook.com/profile.php?id=100013657329110"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/anamikaaa__k"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/anamika-kumari-8b9a6b1b2"
+      ]
+     ]
+    },
+    {
+     "role": "EDITOR-IN-CHIEF",
+     "name": "Kumar Srijan",
+     "detail": "ECE (1904021)",
+     "photo": "team/kumar-srijan",
+     "links": [
+      [
+       "mail",
+       "mailto:kumars.ug19.ec@nitp.ac.in"
+      ]
+     ]
+    },
+    {
+     "role": "CO-EDITOR",
+     "name": "Neelotpal Singh Raghuvanshi",
+     "detail": "CE (1903039)",
+     "photo": "team/neelotpal-singh-neelotpal-singh",
+     "links": [
+      [
+       "mail",
+       "mailto:neelotpalr.ug19.ce@nitp.ac.in"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/aman207053/"
+      ]
+     ]
+    },
+    {
+     "role": "MUN CONVERNER",
+     "name": "Sejal Bansal",
+     "detail": "ME (1901118)",
+     "photo": "team/sejal",
+     "links": [
+      [
+       "mail",
+       "mailto:sejalb.ug19.me@nitp.ac.in"
+      ],
+      [
+       "facebook",
+       "https://www.facebook.com/sejal.bansal.355"
+      ],
+      [
+       "instagram",
+       "https://www.instagram.com/bansal_sejal_/"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/sejal-bansal-4767b6201"
+      ]
+     ]
+    },
+    {
+     "role": "MUN CONVERNER",
+     "name": "Kriti Mathur",
+     "detail": "IMSC CHEM (1908011)",
+     "photo": "team/kriti-mathur",
+     "links": [
+      [
+       "mail",
+       "mailto:kritim.ug19.ch@nitp.ac.in"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/k_r_i_t_i__99"
+      ]
+     ]
+    },
+    {
+     "role": "WEB HEAD",
+     "name": "Akash Deep Narayan",
+     "detail": "CSE (1906005)",
+     "photo": "team/aakash-deep",
+     "links": [
+      [
+       "mail",
+       "mailto:akashn.ug19.cs@nitp.ac.in"
+      ],
+      [
+       "github",
+       "https://github.com/k-akash-i"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/akashdeepnarayan"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/akash-deep-narayan-42a341156"
+      ]
+     ]
+    },
+    {
+     "role": "WEB HEAD",
+     "name": "Aastha Sinha",
+     "detail": "ECE (1904155)",
+     "photo": "team/aastha-sinha",
+     "links": [
+      [
+       "mail",
+       "mailto:asthasinha2305@gmail.com"
+      ],
+      [
+       "github",
+       "https://github.com/AasthaSinha2305"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/aastha-sinha-03751419b/"
+      ]
+     ]
+    },
+    {
+     "role": "CO-WEB HEAD",
+     "name": "Simran Kumari",
+     "detail": "ECE (1904101)",
+     "photo": "team/simran",
+     "links": [
+      [
+       "mail",
+       "mailto:simranrock89@gmail.com"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/__.roy.15__/"
+      ]
+     ]
+    },
+    {
+     "role": "CONTRIBUTOR (WEBSITE)",
+     "name": "Rohit Kumar Singh",
+     "detail": "EE (1902047)",
+     "photo": "team/rohit-kumar-singh",
+     "links": [
+      [
+       "mail",
+       "mailto:nextgenrohit@gmail.com"
+      ],
+      [
+       "github",
+       "https://github.com/voidrohit"
+      ],
+      [
+       "instagram",
+       "https://instagram.com/blankelement/"
+      ],
+      [
+       "linkedin",
+       "https://www.linkedin.com/in/rohit-kumar-singh-9a6510188"
+      ]
+     ]
+    },
+    {
+     "role": "CO-WEB HEAD",
+     "name": "Abhishek Kumar",
+     "detail": "CE (1903108)",
+     "photo": "team/abhishek-kumar",
+     "links": [
+      [
+       "mail",
+       "mailto:abhishekmgs9@gmail.com"
+      ]
+     ]
+    },
+    {
+     "role": "PUBLICITY HEAD",
+     "name": "Yogesh Kumar Rewala",
+     "detail": "CE (1903070)",
+     "photo": "team/no-image",
+     "links": [
+      [
+       "mail",
+       "mailto:yogeshr.ug19.ce@nitp.ac.in"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "art": [
+  {
+   "img": "art/img1",
+   "by": "NITIN DEO",
+   "w": 1280,
+   "h": 1600
+  },
+  {
+   "img": "art/img2",
+   "by": "TANZEELUR REHMAN",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img3",
+   "by": "INSHA",
+   "w": 811,
+   "h": 1600
+  },
+  {
+   "img": "art/img4",
+   "by": "TANZEELUR",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img7",
+   "by": "AKASH DEEP NARAYAN",
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "img": "art/img6",
+   "by": "THATXEEL",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img5",
+   "by": "PURANENDU",
+   "w": 1242,
+   "h": 1600
+  },
+  {
+   "img": "art/img8",
+   "by": "NITIN",
+   "w": 1411,
+   "h": 1600
+  },
+  {
+   "img": "art/img9",
+   "by": "TANZEEL",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img10",
+   "by": "AKASH DEEP NARAYAN",
+   "w": 942,
+   "h": 1280
+  },
+  {
+   "img": "art/img11",
+   "by": "HARSHITA",
+   "w": 1600,
+   "h": 1600
+  },
+  {
+   "img": "art/img12",
+   "by": "MEENAL",
+   "w": 720,
+   "h": 711
+  },
+  {
+   "img": "art/img13",
+   "by": "SHRUTI",
+   "w": 1026,
+   "h": 1600
+  },
+  {
+   "img": "art/img14",
+   "by": "MEENAL",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img15",
+   "by": "HARSHITA",
+   "w": 1422,
+   "h": 1600
+  },
+  {
+   "img": "art/img16",
+   "by": "INSHA",
+   "w": 1230,
+   "h": 1600
+  },
+  {
+   "img": "art/img17",
+   "by": "NITIN",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img18",
+   "by": "TANZEEL",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "img": "art/img19",
+   "by": "MEENAL",
+   "w": 651,
+   "h": 920
+  },
+  {
+   "img": "art/img20",
+   "by": "MEENAL",
+   "w": 1231,
+   "h": 1600
+  },
+  {
+   "img": "art/img21",
+   "by": "INSHA",
+   "w": 900,
+   "h": 1600
+  },
+  {
+   "img": "art/img22",
+   "by": "TANZEELUR",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img23",
+   "by": "THATXEEL",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img24",
+   "by": "THATXEEL",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img25",
+   "by": "TANNZEELUR",
+   "w": 1095,
+   "h": 1600
+  },
+  {
+   "img": "art/img26",
+   "by": "TANZEELUR",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img27",
+   "by": "TANZEEL",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "img": "art/img28",
+   "by": "TANZEEL",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img29",
+   "by": "TANZEELUR REHMAN",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "img": "art/img30",
+   "by": "TANZEELUR",
+   "w": 1257,
+   "h": 1600
+  },
+  {
+   "img": "art/img31",
+   "by": "TANZEELUR",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img32",
+   "by": "TANZEELUR",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img33",
+   "by": "THATXEEL",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "img": "art/img34",
+   "by": "TANZEELUR",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img35",
+   "by": "TANZEELUR",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img36",
+   "by": "TANZEEL",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img37",
+   "by": "TANZEEL",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img60",
+   "by": "TANZEEL",
+   "w": 1600,
+   "h": 1600
+  },
+  {
+   "img": "art/img62",
+   "by": "TANZEEL",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img38",
+   "by": "HARSHITA",
+   "w": 1266,
+   "h": 1600
+  },
+  {
+   "img": "art/img39",
+   "by": "SHRUTI",
+   "w": 1257,
+   "h": 1600
+  },
+  {
+   "img": "art/img40",
+   "by": "PURNENDU",
+   "w": 1280,
+   "h": 1600
+  },
+  {
+   "img": "art/img41",
+   "by": "SHRUTI",
+   "w": 1129,
+   "h": 1600
+  },
+  {
+   "img": "art/img42",
+   "by": "PURNENDU",
+   "w": 1280,
+   "h": 1600
+  },
+  {
+   "img": "art/img43",
+   "by": "PURNENDU",
+   "w": 1280,
+   "h": 1600
+  },
+  {
+   "img": "art/img44",
+   "by": "PURANENDU",
+   "w": 1080,
+   "h": 891
+  },
+  {
+   "img": "art/img49",
+   "by": "PURNENDU",
+   "w": 1080,
+   "h": 1080
+  },
+  {
+   "img": "art/img47",
+   "by": "PURNENDU",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "img": "art/img48",
+   "by": "PURNENDU",
+   "w": 1600,
+   "h": 1238
+  },
+  {
+   "img": "art/img50",
+   "by": "PURNENDU",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img51",
+   "by": "PURNENDU",
+   "w": 1157,
+   "h": 1600
+  },
+  {
+   "img": "art/img52",
+   "by": "PURNENDU",
+   "w": 1291,
+   "h": 1600
+  },
+  {
+   "img": "art/img53",
+   "by": "PURNENDU",
+   "w": 1137,
+   "h": 1600
+  },
+  {
+   "img": "art/img54",
+   "by": "PURNENDU",
+   "w": 1224,
+   "h": 1600
+  },
+  {
+   "img": "art/img55",
+   "by": "PURANENDU",
+   "w": 1317,
+   "h": 1600
+  },
+  {
+   "img": "art/img56",
+   "by": "TANZEEL",
+   "w": 1600,
+   "h": 1526
+  },
+  {
+   "img": "art/img45",
+   "by": "PURNENDU",
+   "w": 1080,
+   "h": 1080
+  },
+  {
+   "img": "art/img46",
+   "by": "PURNENDU",
+   "w": 1280,
+   "h": 1600
+  },
+  {
+   "img": "art/img57",
+   "by": "AKASH DEEP NARAYAN",
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "img": "art/img58",
+   "by": "AKASH DEEP",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img59",
+   "by": "NITIN",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img61",
+   "by": "PURNENDU",
+   "w": 1090,
+   "h": 1600
+  },
+  {
+   "img": "art/img63",
+   "by": "MEENAL",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img64",
+   "by": "NITIN",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "img": "art/img65",
+   "by": "MEENAL",
+   "w": 1600,
+   "h": 1600
+  },
+  {
+   "img": "art/img70",
+   "by": "TANZEEL",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img67",
+   "by": "PURNENDU",
+   "w": 1113,
+   "h": 1600
+  },
+  {
+   "img": "art/img66",
+   "by": "MEENAL",
+   "w": 1197,
+   "h": 1600
+  },
+  {
+   "img": "art/img68",
+   "by": "AKASH KUMAR",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img69",
+   "by": "MEENAL",
+   "w": 1198,
+   "h": 1600
+  },
+  {
+   "img": "art/img71",
+   "by": "CHINMAYEE",
+   "w": 1136,
+   "h": 1600
+  },
+  {
+   "img": "art/img72",
+   "by": "HARSHITA",
+   "w": 1600,
+   "h": 1065
+  },
+  {
+   "img": "art/img73",
+   "by": "CHINMAYEE",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img74",
+   "by": "CHINMAYEE",
+   "w": 1523,
+   "h": 1600
+  },
+  {
+   "img": "art/img75",
+   "by": "CHINMAYEE",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "img": "art/img76",
+   "by": "CHINMAYEE",
+   "w": 1600,
+   "h": 1149
+  },
+  {
+   "img": "art/img77",
+   "by": "HARSHITA",
+   "w": 1198,
+   "h": 1600
+  },
+  {
+   "img": "art/img78",
+   "by": "INSHA",
+   "w": 1055,
+   "h": 1600
+  },
+  {
+   "img": "art/img79",
+   "by": "NITIN",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "img": "art/img80",
+   "by": "AKASH KUMAR",
+   "w": 681,
+   "h": 681
+  },
+  {
+   "img": "art/img81",
+   "by": "AKASH KUMAR",
+   "w": 1555,
+   "h": 1505
+  },
+  {
+   "img": "art/img82",
+   "by": "HARSHITA",
+   "w": 1080,
+   "h": 1346
+  },
+  {
+   "img": "art/img83",
+   "by": "_______",
+   "w": 1080,
+   "h": 1346
+  },
+  {
+   "img": "art/img84",
+   "by": "HARSHITA",
+   "w": 1080,
+   "h": 1080
+  }
+ ],
+ "faq": [
+  {
+   "q": "Expresso events open for all?",
+   "html": "Yes, Expresso events are open for everyone, irrespective of the college and the year of study."
+  },
+  {
+   "q": "How can I join Expresso?",
+   "html": "Every year, Expresso conducts its Induction in the Fall Semester for all students of NIT Patna."
+  },
+  {
+   "q": "Whom to reach out?",
+   "html": "You can drop us a mail at <b><a href=\"mailto:expresso.nit@gmail.com\">expresso.nit@gmail.com</a></b> or contact any of the <b><a href=\"#team\">team members</a></b> for any help/ information."
+  },
+  {
+   "q": "How can I send my Art/ Literary work to Expresso?",
+   "html": "You can mail it to us at <b><a href=\"mailto:expresso.nit@gmail.com\">expresso.nit@gmail.com</a></b> under the subject \"Share my work\" and mention your social handles so that we can tag you at relevant places."
+  },
+  {
+   "q": "What kind of Literary Events does Expresso host?",
+   "html": "Expresso has been hosting Parliamentary Debates, Story Writing, Stand ups, Open Mics, Slam Poetry, Poem Writing, MUNs and many more <b><a href=\"#events\">events</a></b> in the past."
+  },
+  {
+   "q": "What kind of Arts events does Expresso host?",
+   "html": "Expresso organizes many art workshops including Sketching, Water Colour Painting, Graphics Designing and Ink October events till date."
+  },
+  {
+   "q": "Apart from the events what social activities take place at the club?",
+   "html": "Expresso also focusses on building communication skills of its members and thus organizes timely Group Discussion Sessions, Mocks and Writing practice sessions for the members. We also host Expresso Matinees as a part of fun where we screen movies in the college."
+  },
+  {
+   "q": "Something is not working?",
+   "html": "Feel free to report the issue to the developers. Please mail the issue explaining what is not working in the website to the Web Heads.<br><br>AASTHA SINHA <br> <a href=\"mailto:asthasinha2305@gmail.com\">asthasinha2305@gmail.com</a><br><br>AKASH DEEP NARAYAN <br> <a href=\"mailto:akashn.ug19.cs@nitp.ac.in\">akashn.ug19.cs@nitp.ac.in</a>"
+  }
+ ],
+ "dims": {
+  "events/a13": [
+   1280,
+   568
+  ],
+  "events/a14": [
+   1280,
+   594
+  ],
+  "events/a12": [
+   1280,
+   594
+  ],
+  "events/a16": [
+   1600,
+   1186
+  ],
+  "events/a17": [
+   1600,
+   838
+  ],
+  "events/screenshot6": [
+   500,
+   431
+  ],
+  "events/f4": [
+   755,
+   960
+  ],
+  "events/f3": [
+   658,
+   960
+  ],
+  "events/f1": [
+   720,
+   960
+  ],
+  "events/17": [
+   1600,
+   900
+  ],
+  "events/15": [
+   1600,
+   900
+  ],
+  "events/16": [
+   1600,
+   900
+  ],
+  "events/a3": [
+   713,
+   750
+  ],
+  "events/a4": [
+   713,
+   729
+  ],
+  "events/a1": [
+   711,
+   741
+  ],
+  "events/12": [
+   1280,
+   960
+  ],
+  "events/13": [
+   1280,
+   1280
+  ],
+  "events/14": [
+   1280,
+   1280
+  ],
+  "events/2": [
+   1152,
+   864
+  ],
+  "events/3": [
+   1152,
+   864
+  ],
+  "events/6": [
+   1152,
+   864
+  ],
+  "events/tanzeel10": [
+   1600,
+   1200
+  ],
+  "events/nitin5": [
+   1411,
+   1600
+  ],
+  "events/nitin3": [
+   1600,
+   1200
+  ],
+  "events/turncoat1": [
+   1075,
+   502
+  ],
+  "events/turncoat2": [
+   1055,
+   501
+  ],
+  "events/turncoat3": [
+   1040,
+   498
+  ],
+  "events/da-workshop": [
+   1280,
+   1280
+  ],
+  "events/da1": [
+   641,
+   786
+  ],
+  "events/da3": [
+   1280,
+   1280
+  ],
+  "events/gl3": [
+   1600,
+   900
+  ],
+  "events/gl5": [
+   1098,
+   501
+  ],
+  "events/gl1": [
+   1098,
+   500
+  ],
+  "events/homecoming-22": [
+   930,
+   1315
+  ],
+  "events/expresso-martinee-2": [
+   904,
+   1280
+  ],
+  "events/valentine-2022": [
+   899,
+   1280
+  ],
+  "events/sahitya-varta": [
+   1280,
+   853
+  ],
+  "events/amore": [
+   1131,
+   1600
+  ],
+  "events/warofwords": [
+   648,
+   648
+  ],
+  "events/guest-lecture": [
+   1031,
+   1280
+  ],
+  "events/poster": [
+   720,
+   720
+  ],
+  "events/turncoat": [
+   994,
+   1218
+  ],
+  "events/chinmayee-6": [
+   1600,
+   1149
+  ],
+  "events/9-1": [
+   1217,
+   1062
+  ],
+  "events/10": [
+   1280,
+   960
+  ],
+  "events/a2": [
+   1152,
+   864
+  ],
+  "events/19": [
+   1600,
+   900
+  ],
+  "events/f2": [
+   960,
+   821
+  ],
+  "events/a15": [
+   704,
+   663
+  ],
+  "events/32": [
+   1280,
+   594
+  ],
+  "events/hindi-debate": [
+   1280,
+   1280
+  ],
+  "events/english-poetry": [
+   1599,
+   1599
+  ],
+  "events/kakahara": [
+   529,
+   529
+  ],
+  "events/talk-show": [
+   1280,
+   1280
+  ],
+  "events/sahitya-vartax": [
+   420,
+   85
+  ]
+ }
+}

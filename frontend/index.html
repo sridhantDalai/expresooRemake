@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Expresso NITP | Literary &amp; Arts Club, NIT Patna</title>
+<meta name="description" content="Expresso is the official Literary and Arts club of NIT Patna. Roll through a giant sketchbook and colour it in: art gallery, events, team and more.">
+<meta name="theme-color" content="#17152b">
+<link rel="icon" href="/brand/iconexpresso.svg" type="image/svg+xml">
+</head>
+<body>
+<canvas id="world" tabindex="-1" aria-label="A giant open sketchbook you can roll around and paint. Every section is also listed under Contents."></canvas>
+<div id="labels"></div>
+
+<header id="top" inert>
+  <button class="chip brand" data-do="home" aria-label="Expresso, back to the logo"><img src="/brand/iconexpresso.svg" alt="" width="34" height="34"></button>
+  <nav aria-label="Main">
+    <button class="chip" data-do="contents">Contents</button>
+    <button class="chip icon" data-do="overview" aria-label="See the whole page" title="See the whole page"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+    <button class="chip icon" data-do="save" aria-label="Save your painting" title="Save your painting"><svg viewBox="0 0 24 24"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg></button>
+    <button class="chip icon" data-do="sound" aria-label="Sound" aria-pressed="true" title="Sound"><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6l-5 4z"/><path class="on" d="M16.5 9a4.5 4.5 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/><path class="off" d="m17 10 4 4m0-4-4 4"/></svg></button>
+  </nav>
+</header>
+
+<div id="hud" inert>
+  <div class="letters" role="group" aria-label="Your pigments"></div>
+  <p class="painted"><b>0%</b> painted</p>
+</div>
+<p id="hint" role="status"></p>
+<div id="toast" role="status"></div>
+<button id="jump" class="chip" data-do="hop" inert>Hop</button>
+
+<section id="intro" aria-label="Welcome">
+  <div class="load"><p><span>Art.</span> <span>Literature.</span> <span>Explore.</span></p><i></i></div>
+  <div class="band">
+    <div>
+      <h1>Literature and Art are the Finite Expressions of the Infinite Mind</h1>
+      <p>Expresso NITP, the Literary &amp; Arts Club of NIT Patna. This sketchbook is blank. Roll through it and colour it in.</p>
+    </div>
+    <div class="go"><button class="btn gold" data-do="enter">Enter Site</button><button class="btn line" data-do="more">Find Out More</button></div>
+  </div>
+</section>
+
+<aside id="panel" role="dialog" aria-modal="false" aria-labelledby="ptitle" tabindex="-1" hidden></aside>
+<section id="contents" role="dialog" aria-modal="true" aria-label="Contents" tabindex="-1" hidden></section>
+<dialog id="box"></dialog>
+<dialog id="photo"></dialog>
+<div id="flash"></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
