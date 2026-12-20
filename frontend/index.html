@@ -4,48 +4,83 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Expresso NITP | Literary &amp; Arts Club, NIT Patna</title>
-<meta name="description" content="Expresso is the official Literary and Arts club of NIT Patna. Roll through a giant sketchbook and colour it in: art gallery, events, team and more.">
-<meta name="theme-color" content="#17152b">
+<meta name="description" content="Expresso is the official Literary and Arts club of NIT Patna: art gallery, literature, debate, events, team and more, in interactive 3D.">
+<meta name="theme-color" content="#ffb52e">
 <link rel="icon" href="/brand/iconexpresso.svg" type="image/svg+xml">
 </head>
-<body>
-<canvas id="world" tabindex="-1" aria-label="A giant open sketchbook you can roll around and paint. Every section is also listed under Contents."></canvas>
-<div id="labels"></div>
+<body data-page="home">
+<canvas id="gl" aria-hidden="true"></canvas>
 
-<header id="top" inert>
-  <button class="chip brand" data-do="home" aria-label="Expresso, back to the logo"><img src="/brand/iconexpresso.svg" alt="" width="34" height="34"></button>
-  <nav aria-label="Main">
-    <button class="chip" data-do="contents">Contents</button>
-    <button class="chip icon" data-do="overview" aria-label="See the whole page" title="See the whole page"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
-    <button class="chip icon" data-do="save" aria-label="Save your painting" title="Save your painting"><svg viewBox="0 0 24 24"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg></button>
-    <button class="chip icon" data-do="sound" aria-label="Sound" aria-pressed="true" title="Sound"><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6l-5 4z"/><path class="on" d="M16.5 9a4.5 4.5 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/><path class="off" d="m17 10 4 4m0-4-4 4"/></svg></button>
+<header id="top">
+  <a class="brand" href="#" aria-label="Expresso NITP, home"><img src="/brand/iconexpresso.svg" alt="" width="40" height="40"><span>Expresso</span></a>
+  <nav id="nav" aria-label="Main">
+    <a href="#art">Art</a><a href="#literature">Literature</a><a href="#debate">Debate</a><a href="#events">Events</a><a href="#club">Club</a>
   </nav>
+  <button class="ico" data-do="sound" aria-label="Sound" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6l-5 4z"/><path class="on" d="M16.500 9a4.500 4.500 0 0 1 0 6M19 6.500a8 8 0 0 1 0 11"/><path class="off" d="m17 10 4 4m0-4-4 4"/></svg></button>
+  <button class="ico burger" data-do="menu" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
 </header>
 
-<div id="hud" inert>
-  <div class="letters" role="group" aria-label="Your pigments"></div>
-  <p class="painted"><b>0%</b> painted</p>
-</div>
-<p id="hint" role="status"></p>
-<div id="toast" role="status"></div>
-<button id="jump" class="chip" data-do="hop" inert>Hop</button>
+<main>
+<section class="ui" id="home" aria-label="Home">
+  <div class="slot"></div>
+  <div class="motto">
+    <h1>Literature and Art are the Finite Expressions of the Infinite Mind</h1>
+    <p>Art. Literature. Explore.</p>
+    <a class="btn" href="#club">Find Out More</a>
+  </div>
+  <div class="cap"><p id="form" role="status">Press the sculpture</p><div id="dots" role="group" aria-label="Art forms"></div></div>
+  <nav class="words" aria-label="Sections"><a href="#art" data-form="painting">Art</a><a href="#literature" data-form="writing">Literature</a><a href="#debate" data-form="speech">Debate</a><a href="#events" data-form="theatre">Events</a></nav>
+</section>
 
-<section id="intro" aria-label="Welcome">
-  <div class="load"><p><span>Art.</span> <span>Literature.</span> <span>Explore.</span></p><i></i></div>
-  <div class="band">
-    <div>
-      <h1>Literature and Art are the Finite Expressions of the Infinite Mind</h1>
-      <p>Expresso NITP, the Literary &amp; Arts Club of NIT Patna. This sketchbook is blank. Roll through it and colour it in.</p>
+<section class="ui" id="art" aria-label="Art">
+  <div class="slot"></div><div class="focus"></div>
+  <div class="foot">
+    <div class="name"><h2>Art</h2><p>84 works by club members. Spin it, then press one.</p></div>
+    <div class="tools">
+      <div class="seg" role="group" aria-label="Arrange the gallery"><button data-mode="globe" aria-pressed="true">Globe</button><button data-mode="spiral" aria-pressed="false">Spiral</button><button data-mode="room" aria-pressed="false">Room</button></div>
+      <label class="sel"><span class="sr">Artist</span><select id="who"></select></label>
+      <a class="btn" href="#art/list">View as list</a><a class="btn" href="#art/events">Art events</a>
     </div>
-    <div class="go"><button class="btn gold" data-do="enter">Enter Site</button><button class="btn line" data-do="more">Find Out More</button></div>
+  </div>
+  <div class="foot one" hidden>
+    <div class="name"><p id="num"></p><h2 id="by"></h2></div>
+    <div class="tools"><button class="btn" data-art="-1">Previous</button><button class="btn" data-art="1">Next</button><button class="btn fill" data-art="0">Back to all</button></div>
   </div>
 </section>
 
-<aside id="panel" role="dialog" aria-modal="false" aria-labelledby="ptitle" tabindex="-1" hidden></aside>
-<section id="contents" role="dialog" aria-modal="true" aria-label="Contents" tabindex="-1" hidden></section>
+<section class="ui" id="literature" aria-label="Literature">
+  <div class="slot"></div><div class="bookslot"></div>
+  <p class="sr" id="quote" role="status"></p>
+  <input id="keys" class="sr" tabindex="-1" aria-label="Type the passage" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
+  <div class="foot">
+    <div class="name"><h2>Literature</h2><p id="litline">Swipe the book to turn the page.</p></div>
+    <div class="tools"><button class="btn" data-turn="-1">Previous</button><button class="btn" data-turn="1">Next writer</button><button class="btn fill" data-do="type">Type it yourself</button><a class="btn" href="#literature/events">Literary events</a></div>
+  </div>
+</section>
+
+<section class="ui" id="debate" aria-label="Debate">
+  <p class="side a"><b>For</b><span></span></p><p class="side b"><b>Against</b><span></span></p>
+  <div class="motion"><p id="motion"></p><button class="btn" data-do="motion">Another motion</button><i class="time"></i></div>
+  <p class="shout" role="status"></p>
+  <div class="foot">
+    <div class="name"><h2>Debate</h2><p id="debline">Pick a side. Win the room in 18 seconds.</p></div>
+    <div class="tools"><button class="btn fill" data-argue="0">Argue for</button><button class="btn fill" data-argue="1">Argue against</button><a class="btn" href="#debate/events">Debate events</a></div>
+  </div>
+</section>
+
+<section class="ui" id="events" aria-label="Events">
+  <div class="slot"></div>
+  <div class="foot">
+    <div class="name"><p id="evgroup"></p><h2 id="evtitle">Events</h2></div>
+    <div class="tools"><button class="btn" data-ev="-1">Previous</button><button class="btn" data-ev="1">Next</button><button class="btn fill" data-ev="0">Read more</button><label class="sel"><span class="sr">Show</span><select id="kind"><option value="">All events</option><option value="art">Art</option><option value="literature">Literature</option><option value="debate">Debate</option></select></label><a class="btn" href="#events/list">View as list</a></div>
+  </div>
+</section>
+</main>
+
+<div id="club" tabindex="-1" hidden></div>
+<aside id="sheet" role="dialog" aria-modal="true" aria-labelledby="shead" tabindex="-1" hidden></aside>
+<div id="toast" role="status"></div>
 <dialog id="box"></dialog>
-<dialog id="photo"></dialog>
-<div id="flash"></div>
 <script type="module" src="/src/main.js"></script>
 </body>
 </html>

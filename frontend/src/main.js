@@ -3,121 +3,125 @@ import '@fontsource/rozha-one/latin-ext-400.css'
 import '@fontsource/rozha-one/devanagari-400.css'
 import '@fontsource-variable/anek-devanagari/index.css'
 import './style.css'
-import { SECTIONS, TOYS, INK } from './places.js'
-import { mount, lightbox } from './ui/panels.js'
-import * as snd from './world/sound.js'
-import content from './content.json'
+import { content } from './ui/lib.js'
+import { all, ofKind, sheet as sheetOf, club, bind, artists, quotesHtml } from './ui/pages.js'
+import * as snd from './sound.js'
 
-const $ = s => document.querySelector(s), root = document.documentElement
-const coarse = matchMedia('(pointer: coarse)').matches
-const store = { get found() { return JSON.parse(localStorage.ex_found || '[]') }, get met() { return JSON.parse(localStorage.ex_met || '[]') } }
-let world = null, entered = false, muted = false, ink = INK, hintStep = 0
-const panel = $('#panel'), toc = $('#contents')
+const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)], body = document.body
+const PAGES = { home: '#ffb52e', art: '#f1f2f5', literature: '#4a1c0a', debate: '#e5301c', events: '#0c4a3e', club: '#ffb52e' }
+const OLD = { gallery: 'art', words: 'literature', sahitya: 'literature/sahitya', about: 'club' }, PARTS = ['team', 'faq', 'contact']
+const touch = matchMedia('(pointer: coarse)').matches
+let stage, W = {}, page = '', last = null, flat = false, forms = [], found = new Set(JSON.parse(localStorage.ex_forms || '[]'))
 
-// ---------- pigments bar
-const letters = $('#hud .letters')
-letters.innerHTML = `<button class="well has" data-ink="${INK}" style="--c:${INK}" aria-label="Ink" title="Ink"></button>` + SECTIONS.map((s, i) => `<button data-sec="${s.id}" style="--c:${s.color};--on:${s.on}">${'EXPRESSO'[i]}</button>`).join('')
-const hasFound = id => world ? world.found.has(id) : store.found.includes(id)
-function paintBar() {
-  letters.querySelectorAll('[data-sec]').forEach(b => { const s = SECTIONS.find(x => x.id === b.dataset.sec), f = hasFound(s.id); b.classList.toggle('has', f); b.classList.toggle('now', f && ink === s.color); const l = f ? `Paint with ${s.pigment}` : `Not found yet: go to ${s.title}`; b.title = l; b.setAttribute('aria-label', l) })
-  letters.firstChild.classList.toggle('now', ink === INK)
+const rect = s => { const r = $(s).getBoundingClientRect(); return [r.left, r.top, r.width, r.height] }
+let tt; const toast = t => { const e = $('#toast'); e.textContent = t; e.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => e.classList.remove('on'), 4200) }
+
+// ---------- home: the sculpture and its twelve forms
+function dots(id) { $('#dots').innerHTML = forms.map(f => `<button data-f="${f.id}" class="${found.has(f.id) ? 'has' : ''}${f.id === id ? ' now' : ''}" aria-label="${f.name}" title="${f.name}"></button>`).join('') }
+let pressed = false
+const onForm = id => {
+  const f = forms.find(x => x.id === id); dots(id); if (!f || page !== 'home') { if (id === 'infinity') $('#form').textContent = found.size ? 'The infinite mind' : 'Press the sculpture'; if (id === 'logo' && page === 'home') $('#form').textContent = 'Infinite Ideas, One Place'; return }
+  $('#form').textContent = f.name; if (!pressed) return
+  const n = found.size; found.add(id); if (found.size === n) return; localStorage.ex_forms = JSON.stringify([...found]); dots(id)
+  if (found.size === forms.length) setTimeout(() => { if (page === 'home') { W.home.show('logo'); snd.finale(); toast('All 12 art forms found. Infinite Ideas, One Place.') } }, 2600)
 }
-letters.onclick = e => { const b = e.target.closest('button'); if (!b || !world) return; if (b.dataset.ink) world.setColor(INK); else if (hasFound(b.dataset.sec)) world.setColor(SECTIONS.find(s => s.id === b.dataset.sec).color); else world.goTo(b.dataset.sec) }
+$('#dots').onclick = e => { const b = e.target.closest('button'); if (b) { pressed = true; W.home?.show(b.dataset.f) } }
+for (const a of $$('.words a')) { a.onpointerenter = e => { if (e.pointerType === 'mouse') { pressed = false; W.home?.show(a.dataset.form, true) } }; a.onfocus = () => { if (a.matches(':focus-visible')) { pressed = false; W.home?.show(a.dataset.form, true) } } }
 
-// ---------- floating name tags
-const labels = $('#labels'), tags = [...SECTIONS.map(s => ({ ...s, section: true })), ...TOYS].map(p => {
-  const b = document.createElement('button'); b.className = p.section ? 'tag' : 'tag toy'; b.style.setProperty('--c', p.color || '#fff'); b.style.setProperty('--on', p.on || INK)
-  b.innerHTML = p.section ? `<span>${p.title}</span>` : `<span>${p.hint}</span>`; b.tabIndex = p.section ? 0 : -1
-  b.onclick = () => { if (world.near?.id === p.id) world.act(world.places[p.id]); else world.goTo(p.id) }
-  labels.append(b); return { p, b }
-})
-let lastPct = -1, saveT = 0
-function frame(w) {
-  const on = w.mode === 'play', far = w.zoom > 1.3
-  labels.classList.toggle('off', !on)
-  if (on) for (const { p, b } of tags) {
-    const near = !far && w.near?.id === p.id, show = (p.section && !(far && innerWidth < 700)) || (near && !far)
-    if (!show) { if (b.shown !== 0) { b.style.visibility = 'hidden'; b.shown = 0 } continue }
-    const q = w.project(p.x, p.label, p.z + (p.lz || 0)), hw = b.w ||= b.offsetWidth / 2
-    const vis = q.ok && q.x > -60 && q.x < innerWidth + 60 && q.y > -10 && q.y < innerHeight + 20
-    if (!vis) { if (b.shown !== 0) { b.style.visibility = 'hidden'; b.shown = 0 } continue }
-    const x = Math.max(hw + 8, Math.min(innerWidth - hw - 8, q.x)), y = Math.max(104, Math.min(innerHeight - 100, q.y))
-    b.style.transform = `translate(-50%,-100%) translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`; b.style.visibility = 'visible'; b.shown = 1
-    if (b.near !== near || b.far !== far) { b.near = near; b.far = far; b.classList.toggle('near', near); b.classList.toggle('far', far); if (p.section) b.innerHTML = near ? `<span>${p.title}</span><i>Open${coarse ? '' : ' <kbd>Enter</kbd>'}</i>` : `<span>${p.title}</span>`; b.w = b.offsetWidth / 2 }
-    b.classList.toggle('done', w.found.has(p.id))
-  }
-  const pct = Math.round(w.page.percent); if (pct !== lastPct) { lastPct = pct; $('.painted b').textContent = pct + '%' }
-  if (on && hintStep === 1 && !$('#toast').classList.contains('on') && Math.hypot(w.blot.x, w.blot.z + 8.5) > 6) { hintStep = 2; hint(coarse ? 'Roll up to anything to bring it to life. Pinch to zoom.' : 'Roll up to anything to bring it to life. Space to hop, scroll to zoom.', 7000) }
-}
-let hintT; function hint(t, ms) { const h = $('#hint'); h.textContent = t; h.classList.add('on'); clearTimeout(hintT); if (ms) hintT = setTimeout(() => h.classList.remove('on'), ms) }
-let toastT; function toast(html, color, on) { const t = $('#toast'); t.innerHTML = html; t.style.setProperty('--c', color || INK); t.style.setProperty('--on', on || '#fff'); t.classList.add('on'); $('#hint').classList.remove('on'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on'), 3400) }
-const save = () => { if (world) { localStorage.ex_found = JSON.stringify([...world.found]); localStorage.ex_met = JSON.stringify([...world.met]) } }
+// ---------- art
+const onFocus = (i, n, len) => { const [a, b] = $$('#art .foot'); a.hidden = i >= 0; b.hidden = i < 0; if (i >= 0) { $('#by').textContent = content.art[i].by; $('#num').textContent = `${n + 1} of ${len}` } }
+$('#who').innerHTML = artists()
+$('#who').onchange = e => W.art?.set(W.art.mode, e.target.value)
 
-const events = {
-  frame, art: i => lightbox(content.art, i),
-  open: id => { location.hash = id },
-  color: c => { ink = c; paintBar() },
-  found: p => { save(); paintBar(); toast(`<b>${p.pigment}</b> is in your ink. ${world.found.size} of 8 pigments.`, p.color, p.on) },
-  met: () => { save(); const n = world.met.size; toast(`<b>${n} of ${TOYS.length}</b> art forms brought to life.`) },
-  finale: () => toast('<b>Infinite Ideas, One Place.</b> All eight pigments are yours. Save your painting from the top bar.', '#ffb238', INK),
-  film: on => root.classList.toggle('film', on),
-  flash: () => { const f = $('#flash'); f.getAnimations().forEach(a => a.cancel()); f.animate([{ opacity: .95 }, { opacity: 0 }], 500) },
-  photo: c => { const d = $('#photo'), u = c.toDataURL('image/jpeg', .9); d.innerHTML = `<figure><img src="${u}" alt="Your photo"><figcaption>Expresso NITP</figcaption></figure><p><a class="btn gold" download="expresso-photo.jpg" href="${u}">Save photo</a><button class="btn line">Close</button></p>`; d.querySelector('button').onclick = () => d.close(); setTimeout(() => d.showModal(), 350) },
+// ---------- literature
+const typing = on => { $('#literature').classList.toggle('typing', !!on); const b = $('[data-do=type]'); b.textContent = on ? 'Stop typing' : 'Type it yourself'; $('#litline').textContent = on ? 'Type the passage. Every right key calls its letter out of the book.' : 'Swipe the book to turn the page.'; if (!on) $('#keys').blur() }
+const score = (wpm, acc, end) => { let t = `${wpm} words a minute, ${acc}% accurate.`; if (end) { const best = Math.max(wpm, +(localStorage.ex_wpm || 0)); localStorage.ex_wpm = best; t = `Done: ${t} Your best is ${best}.`; $('#keys').blur(); $('#literature').classList.remove('typing'); $('[data-do=type]').textContent = 'Type it again' } $('#litline').textContent = t }
+$('#keys').oninput = e => { for (const c of e.target.value) W.literature.press1(c); e.target.value = '' }
+
+// ---------- debate
+const MOTIONS = ['The book is always better than the film', 'Painting says more than poetry', 'Every engineer should learn to draw', 'Handwriting still matters', 'Chai beats coffee']; let mo = 0
+const motion = () => { $('#motion').textContent = MOTIONS[mo] }; motion()
+const shout = (t, ms = 1800) => { const e = $('.shout'); e.textContent = t; e.classList.remove('on'); e.offsetWidth; if (t) e.classList.add('on'); clearTimeout(shout.t); shout.t = setTimeout(() => e.classList.remove('on'), ms) }
+const deb = {
+  spots: () => { const w = innerWidth, h = innerHeight; return h > w * 1.05 ? [[w / 2, h * .33, Math.min(w * .25, h * .115)], [w / 2, h * .59, Math.min(w * .25, h * .115)]] : [[w * .26, h * .55, Math.min(w * .115, h * .185)], [w * .74, h * .55, Math.min(w * .115, h * .185)]] },
+  state: (s, you, n) => {
+    const el = $('#debate'), act = touch ? 'Tap anywhere, fast' : 'Click or press Space, fast', side = you ? 'against' : 'for'; el.dataset.state = s; el.dataset.you = you ?? ''
+    if (s === 'play') { $('#debline').textContent = act; shout(`Argue ${side}!`, 1300) } else if (s === 'coat') { $('#debline').textContent = `Now you argue ${side}. ${act}`; shout('Turn coat!') }
+    else if (s === 'end') { $('#debline').textContent = n > 50 ? `You won ${n}% of the room. Argue again?` : `You held ${n}% of the room. Try once more.`; shout(n > 50 ? (you ? 'Motion defeated' : 'Motion carried') : 'So close', 2600) } else { $('#debline').textContent = 'Pick a side. Win the room in 18 seconds.'; $('.shout').classList.remove('on') }
+    if (s === 'idle' || s === 'end') $('.time').style.transform = 'scaleX(0)'; if (s === 'idle') deb.tick(0, .5)
+  },
+  tick: (t, s) => { $('.time').style.transform = `scaleX(${Math.max(0, t)})`; $('.side.a span').textContent = Math.round(s * 100) + '%'; $('.side.b span').textContent = Math.round(100 - s * 100) + '%' },
 }
 
-// ---------- sections (the address bar is the source of truth, so links and Back work)
-let opener
-function shiftFor() { return innerWidth < 820 ? [0, innerHeight * .34] : [panel.offsetWidth / 2, 0] }
+// ---------- events
+let ev = all[0]
+const onEvent = (i, e, n) => { ev = e; $('#evtitle').textContent = e.title; $('#evgroup').textContent = `${e.group}, ${i + 1} of ${n}` }
+$('#kind').onchange = e => W.events?.filter(ofKind(e.target.value))
+
+// ---------- sheet
+const sheet = $('#sheet'); let opener
+function openSheet(p, key) {
+  const [t, html] = sheetOf(p, key); opener ||= document.activeElement; sheet.innerHTML = `<div class="head"><h2 id="shead">${t}</h2><button class="btn fill" data-do="close">Close</button></div><div class="in">${flat && p === 'literature' ? quotesHtml() : ''}${html}</div>`
+  sheet.hidden = false; sheet.scrollTop = 0; bind(sheet); body.classList.add('covered'); sheet.focus({ preventScroll: true }); snd.page()
+}
+function shut() { if (sheet.hidden) return; sheet.hidden = true; sheet.innerHTML = ''; body.classList.remove('covered'); opener?.focus?.({ preventScroll: true }); opener = null }
+const close = () => { if (flat && page !== 'home') location.hash = ''; else location.hash = page === 'home' ? '' : page }
+
+// ---------- routing: the address bar decides what is open, so links and Back work
+const clubEl = $('#club'); let clubMade = false
 function route() {
-  const id = location.hash.slice(1), s = SECTIONS.find(x => x.id === id)
-  toc.hidden = true
-  if (s) { if (!entered) enter(true); opener ||= document.activeElement; panel.hidden = false; mount(panel, id, world, close); root.classList.add('reading'); panel.style.animation = 'none'; panel.offsetWidth; panel.style.animation = ''; panel.focus({ preventScroll: true }); snd.page(); world?.openPanel(id, shiftFor()); if (world && !world.found.has(id)) world.discover(id); document.title = `${s.title} | Expresso NITP` }
-  else if (!panel.hidden) { panel.hidden = true; panel.innerHTML = ''; root.classList.remove('reading'); world?.closePanel(); document.title = 'Expresso NITP | Literary & Arts Club, NIT Patna'; if (!world) contents(); opener?.focus?.({ preventScroll: true }); opener = null }
+  let h = decodeURIComponent(location.hash.slice(1)); h = OLD[h] || h; let [p, key] = h.split('/'); let part = ''
+  if (PARTS.includes(p)) { part = p; p = 'club' } if (!PAGES[p]) { p = 'home'; key = '' }
+  const changed = p !== page; page = p
+  if (changed) {
+    body.dataset.page = p; $$('.ui').forEach(u => { u.classList.toggle('on', u.id === p); u.inert = u.id !== p }); $$('#nav a').forEach(a => a.hash === '#' + p ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); menu(false)
+    if (p === 'club' && !clubMade) { club(clubEl); clubMade = true } clubEl.hidden = p !== 'club'; if (p === 'club') clubEl.scrollTop = 0; body.classList.remove('rolled', 'past')
+    document.title = (p === 'home' ? '' : p[0].toUpperCase() + p.slice(1) + ' | ') + 'Expresso NITP | Literary & Arts Club, NIT Patna'; $('meta[name=theme-color]').content = PAGES[p]
+    if (stage) { stage.paused = false; stage.canvas.style.cursor = ''; const id = p === 'club' ? 'home' : p; pressed = false; make(id); stage.go(id, PAGES[p], last, p === 'club' ? 'logo' : 'infinity'); W.home.layout() } last = null
+  }
+  if (part) requestAnimationFrame(() => $('#c-' + part).scrollIntoView({ behavior: changed ? 'auto' : 'smooth' }))
+  if (key || (flat && ['art', 'literature', 'debate', 'events'].includes(p))) openSheet(p, key || 'list'); else shut()
 }
-function close() { history.pushState(null, '', location.pathname); route() }
-addEventListener('hashchange', route); addEventListener('popstate', route)
-addEventListener('resize', () => { if (world?.mode === 'panel') world.wantShift = shiftFor() })
-addEventListener('keydown', e => { if (e.key !== 'Escape' || $('dialog[open]')) return; if (!toc.hidden && world) hideToc(); else if (!panel.hidden) close() })
+clubEl.onscroll = () => { const y = clubEl.scrollTop; body.classList.toggle('rolled', page === 'club' && y > 24); body.classList.toggle('past', page === 'club' && y > innerHeight - 70); if (stage) stage.paused = page === 'club' && clubEl.scrollTop > innerHeight * 1.05 }
+addEventListener('hashchange', route)
+addEventListener('pointerdown', e => { last = [e.clientX, e.clientY]; snd.wake() }, true)
+addEventListener('keydown', e => {
+  snd.wake(); if ($('dialog[open]')) return
+  if (e.key === 'Escape') { if (!sheet.hidden) return close(); if (body.classList.contains('menu')) return menu(false) }
+  if (!sheet.hidden) { if (e.key === 'Tab') { const f = $$('a,button,select', sheet), a = document.activeElement; if (e.shiftKey && (a === f[0] || a === sheet)) { e.preventDefault(); f.at(-1).focus() } else if (!e.shiftKey && a === f.at(-1)) { e.preventDefault(); f[0].focus() } } return }
+  if (page === 'club' || /SELECT|TEXTAREA|INPUT/.test(e.target.tagName) || (e.key === ' ' || e.key === 'Enter') && e.target.closest?.('a,button')) return
+  if (page === 'home') pressed = true; stage?.cur?.key(e)
+})
+$('#gl').addEventListener('pointerdown', () => { if (page === 'home') pressed = true }, true); $('#gl').addEventListener('wheel', () => { if (page === 'home') pressed = true }, { capture: true, passive: true })
 
-function contents() {
-  toc.innerHTML = `<div class="in"><div class="bar"><h2>Contents</h2>${world ? '<button class="btn gold" data-x>Close</button>' : ''}</div>
-  <ol>${SECTIONS.map(s => `<li style="--c:${s.color}"><a href="#${s.id}"><span>${s.title}</span><i></i><em>${hasFound(s.id) ? s.pigment : 'Uncoloured'}</em></a></li>`).join('')}</ol>
-  ${world ? `<h3>Art forms to bring to life</h3><ul>${TOYS.map(t => `<li><button data-toy="${t.id}" class="${world.met.has(t.id) ? 'has' : ''}">${t.title}</button></li>`).join('')}</ul>` : '<p>Your browser could not start the 3D sketchbook, so here is everything in it.</p>'}
-  <footer>© Expresso NITP 2021</footer></div>`
-  toc.hidden = false; toc.focus(); if (world) world.keys.clear()
-}
-function hideToc() { toc.hidden = true; $('[data-do=contents]').focus() }
-toc.onclick = e => { if (e.target.closest('[data-x]')) return hideToc(); const a = e.target.closest('a'), t = e.target.closest('[data-toy]'); if (a && a.hash === location.hash) toc.hidden = true; if (t) { toc.hidden = true; if (!panel.hidden) close(); world.goTo(t.dataset.toy) } }
-
-// ---------- buttons
-function enter(quiet) {
-  if (entered) return; entered = true
-  $('#intro').classList.add('gone'); for (const s of ['#top', '#hud', '#jump']) $(s).inert = false; root.classList.add('in')
-  if (!world) return; world.enter()
-  if (!quiet) { hintStep = 1; hint(coarse ? 'Touch and hold where you want to roll. Tap a model to visit it.' : 'WASD or arrow keys to roll, or hold the mouse where you want to go.') } else hintStep = 1
-}
+const menu = on => { body.classList.toggle('menu', on); $('[data-do=menu]').setAttribute('aria-expanded', on) }
+let muted = false
 const acts = {
-  enter: () => { enter(); if (!world) contents() }, more: () => { location.hash = 'faq' }, contents,
-  home: () => { if (!panel.hidden) close(); world?.goTo('about') },
-  overview: () => world?.setZoom(world.zoom > 1.3 ? 1 : 99),
-  hop: () => world?.hop(),
-  sound: () => { muted = !muted; snd.setMuted(muted); $('[data-do=sound]').setAttribute('aria-pressed', !muted) },
-  save: async () => { if (!world) return; const b = await world.page.poster(), u = URL.createObjectURL(b), a = Object.assign(document.createElement('a'), { href: u, download: 'my-expresso-page.png' }); a.click(); setTimeout(() => URL.revokeObjectURL(u), 9000); toast('<b>Saved.</b> Your page is in your downloads.') },
+  sound: b => { muted = !muted; snd.setMuted(muted); b.setAttribute('aria-pressed', !muted) }, menu: () => menu(!body.classList.contains('menu')), close,
+  type: () => { const on = !$('#literature').classList.contains('typing'); W.literature?.type(on); if (on) $('#keys').focus({ preventScroll: true }) }, motion: () => { mo = (mo + 1) % MOTIONS.length; motion(); W.debate?.reset() },
 }
-document.addEventListener('click', e => { const b = e.target.closest('[data-do]'); if (b) { acts[b.dataset.do](); if (b.dataset.do !== 'contents' && e.detail) b.blur() } })
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-do],[data-mode],[data-art],[data-turn],[data-argue],[data-ev],#nav a'); if (!b) return; const d = b.dataset
+  if (d.do) acts[d.do](b); else if (d.mode) { $$('[data-mode]').forEach(x => x.setAttribute('aria-pressed', x === b)); W.art?.set(d.mode, $('#who').value) }
+  else if (d.art) { +d.art ? W.art.step(+d.art) : W.art.open(-1) } else if (d.turn) W.literature?.turn(+d.turn); else if (d.argue) { W.debate?.start(+d.argue); b.blur() } else if (d.ev) { +d.ev ? W.events?.go(+d.ev) : location.hash = 'events/' + ev.slug } else menu(false)
+})
 
-// ---------- start
-paintBar()
+// ---------- start. Worlds are built the first time they are opened.
+let C
+function make(id) {
+  if (W[id]) return; const box = () => rect(`#${id} .slot`)
+  if (id === 'home') W.home = new C.Home(stage, { box: () => rect(page === 'club' ? '#club .slot' : '#home .slot'), form: onForm })
+  if (id === 'art') W.art = new C.Art(stage, { box: f => rect(f ? '#art .focus' : '#art .slot'), focus: onFocus })
+  if (id === 'literature') W.literature = new C.Literature(stage, { text: box, book: () => { const [x, y, w, h] = rect('#literature .bookslot'); return [x + w / 2, y + h / 2, w] }, quote: (i, q) => { $('#quote').textContent = `${q.text} ${q.by}` }, typing, score })
+  if (id === 'debate') W.debate = new C.Debate(stage, deb)
+  if (id === 'events') W.events = new C.Events(stage, { box, at: onEvent, open: e => { location.hash = 'events/' + e.slug } }, all)
+  stage.add(id, W[id])
+}
 ;(async () => {
-  const bar = $('.load i'), words = document.querySelectorAll('.load span')
-  const prog = k => { bar.style.transform = `scaleX(${k})`; words.forEach((w, i) => w.classList.toggle('on', k > i / 3)) }
-  prog(.04)
   try {
-    const { World } = await import('./world/world.js')
-    const w = new World($('#world'), events); await w.load(prog); world = w
-    world.discover = id => { const p = world.places[id]; world.reveal(p) }
-    world.restore(store.found, store.met); if (import.meta.env.DEV) window.__world = world
-  } catch (e) { console.error(e); world = null; root.classList.add('flat') }
-  paintBar(); $('#intro').classList.add('ready'); world?.splash()
-  if (location.hash) route()
+    const [s, h, f, a, l, d, e] = await Promise.all([import('./gl/stage.js'), import('./gl/home.js'), import('./gl/forms.js'), import('./gl/art.js'), import('./gl/literature.js'), import('./gl/debate.js'), import('./gl/events.js'), document.fonts.load('40px "Rozha One"')])
+    C = { ...h, Art: a.Art, Literature: l.Literature, Debate: d.Debate, Events: e.Events }; forms = f.FORMS; stage = new s.Stage($('#gl')); make('home'); dots()
+    if (import.meta.env.DEV) window.__x = { stage, W, form: f.form }
+  } catch (err) { console.error(err); flat = true; stage = null; body.classList.add('flat') }
+  body.classList.add('ready'); route()
 })()

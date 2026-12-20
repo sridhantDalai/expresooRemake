@@ -47,3 +47,7 @@ export function record(on) {
     b++
   }, 240)
 }
+export const morph = i => { [0, 7, 12].forEach((s, k) => tone(midi(57 + [0, 2, 4, 7, 9, 12, 14, 16, 19, 21, 24, 26][i % 12] + s), { t: k * .06, len: .5, vol: .13, type: 'sine' })); hiss({ f: 5200, len: .4, vol: .07, q: .5 }) }
+export const tick = (n = 0) => tone(midi(72 + n % 12), { len: .12, vol: .07, type: 'sine' })
+export const pop = s => tone(s ? 520 : 340, { to: s ? 760 : 520, len: .09, vol: .2, type: 'sine' })
+export const swish = () => hiss({ f: 900, len: .3, vol: .16, q: .7 })

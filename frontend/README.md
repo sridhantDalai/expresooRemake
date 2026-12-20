@@ -1,8 +1,13 @@
-# Expresso NITP website
+# Expresso NITP
 
-Run it: `npm install`, then `npm run dev`, and open http://localhost:5173. `npm run build` writes the deployable site to `dist/`.
+The website of Expresso, the Literary and Arts club of NIT Patna. Vite, three.js and plain JavaScript.
 
-- `src/content.json`: all text, team, events, FAQ and artwork credits. Edit this to update the site.
-- `src/places.js`: where each section and art form sits on the page, and its colour.
-- `src/world/`: the 3D sketchbook (models, paint, physics, sound). `src/ui/panels.js`: the section sheets.
-- `scripts/import-old-site.py <old-repo>`: regenerates `content.json` and `public/img` from the old repository. It overwrites manual edits.
+    npm install
+    npm run dev      # http://localhost:5173
+    npm run build    # static site in dist/
+
+- `src/content.json` holds every word, name and link from the old site. Edit text here.
+- `public/img` holds the photos and artworks (`name.webp` large, `name.s.webp` small).
+- `scripts/import-old-site.py <old repo>` rebuilds both from the old site.
+- `src/gl` is the 3D: `home` (bead sculpture), `forms` (the twelve art forms, built in a worker), `art`, `literature`, `debate`, `events`, all drawn by `stage`.
+- `src/ui/pages.js` is the club page and the side sheets. The debate motions are in `src/main.js`.
